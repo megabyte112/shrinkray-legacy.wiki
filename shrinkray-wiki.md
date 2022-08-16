@@ -14,9 +14,9 @@ It works best with videos 1-2 minutes long, compressing to 8MB.
 
 Firstly, install Python either from [their website](https://www.python.org/downloads/), or the [Microsoft Store](https://apps.microsoft.com/store/detail/python-39/9P7QFQMJRFP7).
 
-Now you will need to install [FFMPEG](https://ffmpeg.org/download.html). Download [yt-dlp](https://github.com/yt-dlp/yt-dlp/releases) and save it to the "bin" folder within the downloaded FFMPEG files.
+Now you will need to install [FFMPEG](https://ffmpeg.org/download.html).
 
-Next, FFMPEG's "bin" folder will need to be added to your system PATH. Here's a brief tutorial on how to do this on Windows:
+FFMPEG's "bin" folder will need to be added to your system PATH. Here's a brief tutorial on how to do this on Windows:
 
 ### 1) Copy the location of FFMPEG's "bin" folder
 
@@ -50,12 +50,12 @@ This will be wherever you extracted FFMPEG to. I saved it to Program Files.
 
 The first time shrinkray is launched, you will likely need to install dependencies. shrinkray will do this automatically for you using Python's built in "pip" package manager. You may see some warnings or errors during installation, but if you see "Installation complete!", you can assume everything is good.
 
-You will also be warned if FFMPEG or yt-dlp isn't detected.
+You will also be warned if FFMPEG isn't detected.
 
 # Troubleshooting
 
 ### FFMPEG can't be found!
-Check that FFMPEG's "bin" folder contains 'ffmpeg', 'ffprobe', and 'yt-dlp'. Run through the steps of adding to your system PATH again, you may need to restart your PC.
+Check that FFMPEG's "bin" folder contains 'ffmpeg' and 'ffprobe'. Run through the steps of adding to your system PATH again, you may need to restart your PC.
 
 ### I can give a video, but it doesn't work!
 Open an issue and include the 'shrinkray.log' from shrinkray's "logs" folder. I'll be happy to figure it out.
