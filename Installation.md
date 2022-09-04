@@ -1,5 +1,3 @@
-# Installation
-
 Firstly, install Python either from [their website](https://www.python.org/downloads/), or the [Microsoft Store](https://apps.microsoft.com/store/detail/python-39/9P7QFQMJRFP7).
 
 Now you will need to install [FFMPEG](https://ffmpeg.org/download.html).
