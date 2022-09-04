@@ -30,7 +30,9 @@ This will be wherever you extracted FFMPEG to. I saved it to Program Files.
 
 ![image](https://user-images.githubusercontent.com/74556753/183140693-9e98c5a0-35b3-44ac-b1d0-7bfe452acba6.png)
 
-### 6) Choose "Ok" on all windows, then run shrinkray!
+### 6) Choose "Ok" on all windows.
+
+You can now download the latest shrinkray.py from the [Releases](https://github.com/megabyte112/shrinkray/releases) page, and run it.
 
 # First Launch
 
